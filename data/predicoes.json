@@ -1,13 +1,5 @@
 [
   {
-    "data": "2026-07-29",
-    "taxa": 0.87783,
-    "score": 67,
-    "decisao": "AGUARDAR",
-    "taxa_7d": 0.86628,
-    "correto_7d": false
-  },
-  {
     "data": "2026-07-30",
     "taxa": 0.87467,
     "score": 55,
@@ -620,7 +612,7 @@
     "taxa": 0.91094,
     "score": 44,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.917,
+    "taxa_7d": 0.91699,
     "correto_7d": null
   },
   {
@@ -628,7 +620,7 @@
     "taxa": 0.91348,
     "score": 38,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.91895,
+    "taxa_7d": 0.91898,
     "correto_7d": null
   },
   {
@@ -636,7 +628,7 @@
     "taxa": 0.91338,
     "score": 44,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.92236,
+    "taxa_7d": 0.92237,
     "correto_7d": null
   },
   {
@@ -644,7 +636,7 @@
     "taxa": 0.91217,
     "score": 44,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.92378,
+    "taxa_7d": 0.92374,
     "correto_7d": null
   },
   {
@@ -652,7 +644,7 @@
     "taxa": 0.91167,
     "score": 36,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.92411,
+    "taxa_7d": 0.92405,
     "correto_7d": null
   },
   {
@@ -660,7 +652,7 @@
     "taxa": 0.91555,
     "score": 38,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.92139,
+    "taxa_7d": 0.92137,
     "correto_7d": null
   },
   {
@@ -668,7 +660,7 @@
     "taxa": 0.91775,
     "score": 38,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.92023,
+    "taxa_7d": 0.9202,
     "correto_7d": null
   },
   {
@@ -676,7 +668,7 @@
     "taxa": 0.92166,
     "score": 38,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.91977,
+    "taxa_7d": 0.91995,
     "correto_7d": null
   },
   {
@@ -684,7 +676,7 @@
     "taxa": 0.92357,
     "score": 38,
     "decisao": "PARCIAL",
-    "taxa_7d": null,
+    "taxa_7d": 0.924,
     "correto_7d": null
   },
   {
@@ -714,6 +706,14 @@
   {
     "data": "2026-12-11",
     "taxa": 0.92127,
+    "score": 49,
+    "decisao": "PARCIAL",
+    "taxa_7d": null,
+    "correto_7d": null
+  },
+  {
+    "data": "2026-12-12",
+    "taxa": 0.924,
     "score": 49,
     "decisao": "PARCIAL",
     "taxa_7d": null,
