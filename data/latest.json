@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-16",
-  "taxa_atual": 0.92993,
-  "wise_taxa": 0.93188,
+  "taxa_atual": 0.93042,
+  "wise_taxa": 0.937031,
   "wise_fee_usd_ref": 21.43,
-  "wise_eur_ref": 4639.43,
+  "wise_eur_ref": 4665.07,
   "wise_montante_ref": 5000,
   "wise_fee_fixo": 1.48,
   "wise_fee_variavel_pct": 0.399,
@@ -828,15 +828,15 @@
     },
     {
       "data": "2026-12-14",
-      "taxa": 0.9274
+      "taxa": 0.92743
     },
     {
       "data": "2026-12-15",
-      "taxa": 0.9299
+      "taxa": 0.93005
     },
     {
       "data": "2026-12-16",
-      "taxa": 0.92993
+      "taxa": 0.93042
     }
   ]
 }
