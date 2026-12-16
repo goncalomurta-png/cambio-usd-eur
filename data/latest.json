@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15",
-  "taxa_atual": 0.92945,
-  "wise_taxa": 0.931532,
+  "updated": "2026-12-16",
+  "taxa_atual": 0.92993,
+  "wise_taxa": 0.93188,
   "wise_fee_usd_ref": 21.43,
-  "wise_eur_ref": 4637.7,
+  "wise_eur_ref": 4639.43,
   "wise_montante_ref": 5000,
   "wise_fee_fixo": 1.48,
   "wise_fee_variavel_pct": 0.399,
   "juro_usd": 3.39,
   "juro_eur": 1.98,
-  "score_hoje": 51,
+  "score_hoje": 43,
   "decisao_hoje": "PARCIAL",
   "acuidade": {
     "dia": {
@@ -34,10 +34,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-05-29",
-      "taxa": 0.859
-    },
     {
       "data": "2026-05-30",
       "taxa": 0.85875
@@ -812,31 +808,35 @@
     },
     {
       "data": "2026-12-09",
-      "taxa": 0.92032
+      "taxa": 0.92033
     },
     {
       "data": "2026-12-10",
-      "taxa": 0.9201
+      "taxa": 0.92011
     },
     {
       "data": "2026-12-11",
-      "taxa": 0.92412
+      "taxa": 0.92421
     },
     {
       "data": "2026-12-12",
-      "taxa": 0.92444
+      "taxa": 0.92452
     },
     {
       "data": "2026-12-13",
-      "taxa": 0.9251
+      "taxa": 0.92518
     },
     {
       "data": "2026-12-14",
-      "taxa": 0.92708
+      "taxa": 0.9274
     },
     {
       "data": "2026-12-15",
-      "taxa": 0.92945
+      "taxa": 0.9299
+    },
+    {
+      "data": "2026-12-16",
+      "taxa": 0.92993
     }
   ]
 }
