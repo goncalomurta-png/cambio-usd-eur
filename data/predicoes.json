@@ -1,13 +1,5 @@
 [
   {
-    "data": "2026-08-03",
-    "taxa": 0.86817,
-    "score": 51,
-    "decisao": "PARCIAL",
-    "taxa_7d": 0.86595,
-    "correto_7d": null
-  },
-  {
     "data": "2026-08-04",
     "taxa": 0.86816,
     "score": 41,
@@ -652,7 +644,7 @@
     "taxa": 0.92166,
     "score": 38,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.92011,
+    "taxa_7d": 0.92009,
     "correto_7d": null
   },
   {
@@ -660,7 +652,7 @@
     "taxa": 0.92357,
     "score": 38,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.92452,
+    "taxa_7d": 0.9245,
     "correto_7d": null
   },
   {
@@ -668,7 +660,7 @@
     "taxa": 0.92236,
     "score": 38,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.93005,
+    "taxa_7d": 0.93018,
     "correto_7d": null
   },
   {
@@ -676,7 +668,7 @@
     "taxa": 0.92144,
     "score": 36,
     "decisao": "PARCIAL",
-    "taxa_7d": 0.93042,
+    "taxa_7d": 0.93107,
     "correto_7d": null
   },
   {
@@ -684,7 +676,7 @@
     "taxa": 0.92,
     "score": 54,
     "decisao": "PARCIAL",
-    "taxa_7d": null,
+    "taxa_7d": 0.93433,
     "correto_7d": null
   },
   {
@@ -714,6 +706,14 @@
   {
     "data": "2026-12-16",
     "taxa": 0.92993,
+    "score": 43,
+    "decisao": "PARCIAL",
+    "taxa_7d": null,
+    "correto_7d": null
+  },
+  {
+    "data": "2026-12-17",
+    "taxa": 0.93433,
     "score": 43,
     "decisao": "PARCIAL",
     "taxa_7d": null,
